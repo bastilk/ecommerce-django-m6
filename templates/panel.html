@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="card">
+    <h2>Panel de Usuario</h2>
+    <p>Bienvenido, <strong>{{ user.username }}</strong></p>
+    <p>Has iniciado sesión correctamente en el sistema.</p>
+</div>
+
+<div class="card">
+    <h3>Sección interna protegida</h3>
+    <p>Aquí podrías gestionar productos, revisar pedidos o administrar tu cuenta.</p>
+</div>
+
+{% endblock %}

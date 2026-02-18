@@ -1,0 +1,37 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1>Ecommerce Portafolio - Bastián Alarcón</h1>
+<p>Bienvenido a la tienda demostrativa del módulo 6. Sistema con autenticación de usuarios.</p>
+
+<h2>Productos destacados</h2>
+
+<div class="productos">
+
+    <div class="card">
+        <h3>Notebook Gamer</h3>
+        <p>Procesador Ryzen 7, 16GB RAM.</p>
+        <strong>$950.000</strong>
+    </div>
+
+    <div class="card">
+        <h3>Smartphone Pro</h3>
+        <p>128GB, cámara 50MP.</p>
+        <strong>$520.000</strong>
+    </div>
+
+    <div class="card">
+        <h3>Auriculares Bluetooth</h3>
+        <p>Cancelación de ruido activa.</p>
+        <strong>$89.990</strong>
+    </div>
+
+</div>
+
+{% if not user.is_authenticated %}
+    <br>
+    <a href="{% url 'login' %}" class="btn">Iniciar sesión para acceder al panel</a>
+{% endif %}
+
+{% endblock %}
